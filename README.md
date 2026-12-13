@@ -1,6 +1,6 @@
 # Orbis
 
-Orbis is a free AI agent you can watch think. Give it a task: it writes a plan, searches the web, calculates, runs small code in a sandbox and checks its own answer, step by step, in front of you. By swayam.lab, a small independent project from Bidar, India.
+Orbis is a free AI agent you can watch think. Give it a task: it writes a plan, searches the web, calculates, runs small code in a sandbox and checks its own answer, step by step, in front of you. By swayam.lab, a small independent project from Bangalore, India.
 
 - **Try it in your browser:** https://orbis-coder.pages.dev (free with an email account, 5 hosted answers per account per day)
 - **Android app (beta):** get `Orbis.apk` from the [latest release](https://github.com/owel-ai/orbis/releases/latest). It is a sideloaded app, so Android will ask you to allow installs from your browser or file manager. The app is a thin wrapper around the web app.
